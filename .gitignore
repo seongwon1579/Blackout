@@ -1,6 +1,9 @@
 # Visual Studio 2015 user specific files
 .vs/
 
+# Rider 개인 설정 (사용자별)
+*.DotSettings.user
+
 # Compiled Object files
 *.slo
 *.lo
@@ -40,7 +43,6 @@
 *.sdf
 *.VC.db
 *.VC.opendb
-.vsconfig
 
 # Precompiled Assets
 SourceArt/**/*.png
@@ -73,3 +75,12 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# External Asset Files
+Content/Assets/**
+!Content/Assets/.gitkeep
+Content/RemnantAssets/**
+!Content/RemnantAssets/.gitkeep
+
+# Claude Generated Files
+.claude/*
